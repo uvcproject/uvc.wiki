@@ -1,5 +1,5 @@
 Welcome to the uvc wiki!
-In order to create the masternode, you need only 3 steps to get over.
+In order to create the masternode, you need only a few steps to complete.
 
 # Step1 Buy a VPS
 You can use your budget to buy VPS from any carrier. MN does not require a lot of hardware, just 1CPU/1G of RAM is enough, and may cost as little as $5 per month.
