@@ -19,20 +19,20 @@ masternode=1
 masternodeprivkey={your masternode's private key which is generated in step5}  
 listen=1  
 daemon=1  
-externip= {your VPS's external ip}  
+externalip={your VPS's external ip}  
 
 For example:  
 masternode=1  
 masternodeprivkey=mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv  
 listen=1  
 daemon=1  
-externip= 5.9.25.40  
+externalip=5.9.25.40  
 
 # Step5 Generate a Masternode private key
-Open the console window of your wallet and execute the following instructions:  
+Open the console window of your wallet and execute the following command:  
 masternode genkey  
 
-You will get strings like this: mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv, which is the private key of your Masternode.fill this string in the corresponding location in the uvc.conf file mentioned above.
+You will get a string like this: mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv, which is the private key of your Masternode. just fill this string in the corresponding location in uvc.conf file mentioned above.
 
 # Step6 Obtain Masternode Outputs
 Just on the same place of mentioned in step5 and execute the follow command:  
