@@ -30,4 +30,6 @@ externip= 5.9.25.40
 
 # Step5 Generate a Masternode private key
 Open the console window of your wallet and execute the following instructions:  
-masternode genkey
+masternode genkey  
+
+You will get strings like this: mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv, which is the private key of your Masternode.fill this string in the corresponding location in the uvc.conf file mentioned above.
