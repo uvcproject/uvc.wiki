@@ -68,8 +68,8 @@ Exit your wallet(if it's running) and restart it.
 If you are not able to see the masternode tab shows on the main window of wallet, click on menu settings->options to open the options windows, then checked the option "show masternode tab" on tab "wallet", then restart wallet.
 
 # Step9 Start your masternode
-Once you have completed above steps correctly, you have be ready to run a masternode right now.  
-On Masternode Tab, you can select any masternode from the list view then click on "start alias" button to start it. Enjoy your MN now.
+Once you have completed above steps correctly, you are ready to run a masternode now.  
+On Masternode Tab, select any masternode from the list view then click on "start alias" button to start it. Enjoy your MN .
 
 # Conclusion
 The steps shown above are for Windows wallet. If you have a Linux wallet, these commands can also be done with a program called uvc-cli. If you have any problems please contact us on our social media.
