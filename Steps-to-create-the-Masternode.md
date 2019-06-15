@@ -14,7 +14,7 @@ If you want to run the master node, you must prepare an unspent transaction outp
 Assuming that you have completed the above work, we can proceed to the next step.
 
 # Step4 Config uvc.conf to enable masternode
-the following items should be added to uvc.conf with associated value.
+the following items should be added to uvc.conf with associated value.  
 masternode=1  
 masternodeprivkey={your masternode's private key which is generated in step5}  
 listen=1  
