@@ -61,4 +61,8 @@ your master alias your vps external ip:10809 masternode privkey txhash outputidx
 As a sample used above parameters:  
 MYMN 5.9.25.40:10809 mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv 175cb1fdcc3e3c4c57fe4af864b92c6a4ccfeaeccc4188a90bf932a050d23604 0  
 
-After doing above modifications remember to save before exit.
+After doing above modifications be sure to save before exit from editor.
+
+# Step8 Restart wallet
+exit your running wallet and restart it.  
+If you are not able to see the masternode tab shows on the main window of wallet, click on menu settings->options to open the options windows, then checked the option "show masternode tab" on tab "wallet", after doing that restart wallet.
