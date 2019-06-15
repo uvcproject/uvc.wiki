@@ -15,9 +15,9 @@ Assuming that you have completed the above work, we can proceed to the next step
 
 # Step4 Config uvc.conf to enable masternode
 the following items should be added to uvc.conf with associated value.
-masternode=1
-masternodeprivkey={your masternode's private key which is generated in step5}
-listen=1
-daemon=1
-server=1
-externip= {your VPS's external ip}
+masternode=1  
+masternodeprivkey={your masternode's private key which is generated in step5}  
+listen=1  
+daemon=1  
+server=1  
+externip= {your VPS's external ip}  
