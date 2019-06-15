@@ -21,3 +21,12 @@ listen=1
 daemon=1  
 server=1  
 externip= {your VPS's external ip}  
+
+For example:  
+masternode=1  
+masternodeprivkey=mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv  
+listen=1  
+daemon=1  
+server=1  
+externip= 5.9.25.40  
+  
