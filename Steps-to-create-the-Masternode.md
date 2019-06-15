@@ -50,10 +50,15 @@ Now you can get a string result which represents the outputs of a masternode col
   
 Keep these two outputs in mind. If you deposite 10,000 UVC into your wallet multiple times, there may be multiple outputs here, each of which is valid.
 
-# Step7 Modify masternode.conf to enable your Single or multiple Masternode
-# Masternode config file
-# Format: alias IP:port masternodeprivkey collateral_output_txid collateral_output_index
-# Example: mn1 127.0.0.2:10807 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 2bcd3c84c84f87eaa86e4e56834c92927a07f9e18718810b92e0d0324456a67c 0
+# Step7 Modify masternode.conf
+Masternode config file
+Format: alias IP:port masternodeprivkey collateral_output_txid collateral_output_index
+Example: mn1 127.0.0.2:10807 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 2bcd3c84c84f87eaa86e4e56834c92927a07f9e18718810b92e0d0324456a67c 0
 
-Add a line with the follow format, remember to remove the first #:  
-your master alias your vps external ip:10809 masternode privkey txhash outputidx
+Add a line with the follow format, remember to remove the leading #:  
+your master alias your vps external ip:10809 masternode privkey txhash outputidx  
+  
+As a sample used above parameters:  
+MYMN 5.9.25.40:10809 mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv 175cb1fdcc3e3c4c57fe4af864b92c6a4ccfeaeccc4188a90bf932a050d23604 0  
+
+After doing above modifications remember to save before exit.
