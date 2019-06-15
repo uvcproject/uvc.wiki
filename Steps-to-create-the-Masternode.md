@@ -33,3 +33,17 @@ Open the console window of your wallet and execute the following instructions:
 masternode genkey  
 
 You will get strings like this: mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv, which is the private key of your Masternode.fill this string in the corresponding location in the uvc.conf file mentioned above.
+
+# Step6 Obtain Masternode Outputs
+Just on the same place of mentioned in step5 and execute the follow command:  
+masternode outputs  
+
+Now you can get a string result which represents the outputs of a masternode collateral if you have already deposited enough funds to your wallet. which looks like this:  
+
+￼
+[  
+  {  
+    "txhash": "175cb1fdcc3e3c4c57fe4af864b92c6a4ccfeaeccc4188a90bf932a050d23604",  
+    "outputidx": 0  
+  }  
+]  
