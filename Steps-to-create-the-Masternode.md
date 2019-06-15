@@ -8,3 +8,16 @@ You can use your budget to buy VPS from any carrier. MN does not require a lot o
 Choose the version based on your operating system.We offer Win64 and Linux64 two versions.
 After download you can read this guide to install the wallet: https://github.com/uvcproject/uvc/tree/master/doc
 Once the UVC wallet is up and running, you can proceed to the next step.
+
+# Step3 Gain your Masternode collateral
+If you want to run the master node, you must prepare an unspent transaction output (UXTO) that is exactly equal to 10K UVC. In layman's terms, you have to buy 10,000 UVC from an exchange or market.Then transfer them to your wallet address and wait for at least 10 blocks to confirm.
+Assuming that you have completed the above work, we can proceed to the next step.
+
+# Step4 Config uvc.conf to enable masternode
+the following items should be added to uvc.conf with associated value.
+masternode=1
+masternodeprivkey={your masternode's private key which is generated in step5}
+listen=1
+daemon=1
+server=1
+externip= {your VPS's external ip}
