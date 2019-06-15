@@ -47,3 +47,5 @@ Now you can get a string result which represents the outputs of a masternode col
     "outputidx": 0  
   }  
 ]  
+  
+Keep these two outputs in mind. If you deposite 10,000 UVC into your wallet multiple times, there may be multiple outputs here, each of which is valid.
