@@ -64,5 +64,12 @@ MYMN 5.9.25.40:10809 mecfta5QSoSSNEWCqeBG4gvRPc72ZMX5rM1Fh7nfNqkBLKMjWv 175cb1fd
 After doing above modifications be sure to save before exit from editor.
 
 # Step8 Restart wallet
-exit your running wallet and restart it.  
-If you are not able to see the masternode tab shows on the main window of wallet, click on menu settings->options to open the options windows, then checked the option "show masternode tab" on tab "wallet", after doing that restart wallet.
+Exit your wallet(if it's running) and restart it.  
+If you are not able to see the masternode tab shows on the main window of wallet, click on menu settings->options to open the options windows, then checked the option "show masternode tab" on tab "wallet", then restart wallet.
+
+# Step9 Start your masternode
+Once you have completed above steps correctly, you have be ready to run a masternode right now.  
+On Masternode Tab, you can select any masternode from the list view then click on "start alias" button to start it. Enjoy your MN now.
+
+#conclusion
+The steps shown above are for Windows wallet. If you have a Linux wallet, these commands can also be done with a program called uvc-cli. If you have any problems please contact us on our social media.
